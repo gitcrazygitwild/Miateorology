@@ -1,34 +1,34 @@
 {
   "windowDays": 30,
-  "asOf": "2026-11-28T13:14:53.427-05:00",
+  "asOf": "2026-11-29T13:42:45.328-05:00",
   "leaderboard": [
     {
       "provider": "dwdIcon",
-      "daysScored": 10,
-      "meanOverallAbsF": 7.8,
-      "meanWindAbsMph": 22,
+      "daysScored": 11,
+      "meanOverallAbsF": 7.4,
+      "meanWindAbsMph": 20.6,
       "precipHitRate": 87.5
     },
     {
       "provider": "openMeteo",
       "daysScored": 30,
-      "meanOverallAbsF": 8.6,
-      "meanWindAbsMph": 23.6,
-      "precipHitRate": 96.4
+      "meanOverallAbsF": 8.5,
+      "meanWindAbsMph": 23.2,
+      "precipHitRate": 96.3
     },
     {
       "provider": "metNo",
       "daysScored": 30,
-      "meanOverallAbsF": 11.6,
-      "meanWindAbsMph": 28.7,
-      "precipHitRate": 92.9
+      "meanOverallAbsF": 11.3,
+      "meanWindAbsMph": 27.8,
+      "precipHitRate": 92.6
     },
     {
       "provider": "nws",
       "daysScored": 30,
-      "meanOverallAbsF": 12.3,
-      "meanWindAbsMph": 30.2,
-      "precipHitRate": 92.9
+      "meanOverallAbsF": 12,
+      "meanWindAbsMph": 29.3,
+      "precipHitRate": 92.6
     }
   ]
 }
