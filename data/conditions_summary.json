@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-11-29T13:42:45.328-05:00",
+  "generatedAt": "2026-11-30T18:25:41.482-05:00",
   "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "sources": {
       "nws": {
-        "date": "2026-11-29",
-        "summary": "Partly Sunny",
-        "precipProbability": 100,
-        "windMph": 13,
-        "rain": true,
-        "snow": false,
-        "thunder": false
-      },
-      "openMeteo": {
-        "date": "2026-11-29",
-        "summary": "Overcast",
-        "precipProbability": 25,
-        "windMph": 19.5,
+        "date": "2026-11-30",
+        "summary": "Mostly Clear",
+        "precipProbability": 0,
+        "windMph": 6,
         "rain": false,
         "snow": false,
         "thunder": false
       },
-      "metNo": {
-        "date": "2026-11-29",
-        "summary": "Partlycloudy Day",
-        "precipProbability": null,
-        "windMph": 11,
+      "openMeteo": {
+        "date": "2026-11-30",
+        "summary": "Rain",
+        "precipProbability": 98,
+        "windMph": 33.3,
         "rain": true,
         "snow": false,
         "thunder": false
       },
-      "dwdIcon": {
-        "date": "2026-11-29",
-        "summary": "Light rain",
+      "metNo": {
+        "date": "2026-11-30",
+        "summary": "Clearsky Night",
         "precipProbability": null,
-        "windMph": 7.9,
+        "windMph": 7.8,
+        "rain": false,
+        "snow": false,
+        "thunder": false
+      },
+      "dwdIcon": {
+        "date": "2026-11-30",
+        "summary": "Rain",
+        "precipProbability": null,
+        "windMph": 13.4,
         "rain": true,
         "snow": false,
         "thunder": false,
@@ -47,20 +47,20 @@
       }
     },
     "consensus": {
-      "rainSignal": "strong",
+      "rainSignal": "medium",
       "snowSignal": "off",
       "thunderSignal": "off",
-      "avgPrecipProbability": 62.5,
-      "avgWindMph": 12.9,
-      "windSignal": "weak",
+      "avgPrecipProbability": 49,
+      "avgWindMph": 15.1,
+      "windSignal": "strong",
       "summary": "Rain signal present"
     },
-    "writeup": "Showers look likely with temperatures near 61° / 44° and about 63% average precipitation signal."
+    "writeup": "Showers look likely with temperatures near 59° / 39° and about 49% average precipitation signal plus wind around 15 mph."
   },
   "next7Summary": {
     "rainDays": 4,
     "snowDays": 0,
     "thunderDays": 0,
-    "windyDays": 4
+    "windyDays": 5
   }
 }
