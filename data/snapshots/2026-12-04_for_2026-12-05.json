@@ -1,0 +1,41 @@
+{
+  "precipitationForecastVersion": 2,
+  "issuedAt": "2026-12-04T14:06:57.445-05:00",
+  "issuedDate": "2026-12-04",
+  "targetDate": "2026-12-05",
+  "location": {
+    "name": "Richmond, VA",
+    "lat": 37.5407,
+    "lon": -77.436
+  },
+  "forecasts": {
+    "nws": {
+      "highF": 76,
+      "lowF": 52,
+      "windMph": 8,
+      "precipProbability": 78,
+      "precipExpected": true
+    },
+    "openMeteo": {
+      "highF": 70,
+      "lowF": 54.9,
+      "windMph": 22.8,
+      "precipProbability": 51,
+      "precipExpected": false
+    },
+    "metNo": {
+      "highF": 72.1,
+      "lowF": 56.1,
+      "windMph": 10.7,
+      "precipProbability": null,
+      "precipExpected": true
+    },
+    "dwdIcon": {
+      "highF": 74.4,
+      "lowF": 58.9,
+      "windMph": 6,
+      "precipProbability": null,
+      "precipExpected": true
+    }
+  }
+}
