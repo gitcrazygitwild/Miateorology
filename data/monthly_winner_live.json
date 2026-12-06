@@ -1,31 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-05T13:47:20.021-05:00",
+  "generatedAt": "2026-12-06T13:44:09.027-05:00",
   "leader": {
-    "provider": "openMeteo",
-    "daysScored": 1,
-    "meanOverallAbsF": 0.6
+    "provider": "dwdIcon",
+    "daysScored": 2,
+    "meanOverallAbsF": 1.8
   },
   "standings": [
     {
-      "provider": "openMeteo",
-      "daysScored": 1,
-      "meanOverallAbsF": 0.6
+      "provider": "dwdIcon",
+      "daysScored": 2,
+      "meanOverallAbsF": 1.8
     },
     {
-      "provider": "dwdIcon",
-      "daysScored": 1,
-      "meanOverallAbsF": 1.9
+      "provider": "openMeteo",
+      "daysScored": 2,
+      "meanOverallAbsF": 2.3
     },
     {
       "provider": "metNo",
-      "daysScored": 1,
-      "meanOverallAbsF": 3.8
+      "daysScored": 2,
+      "meanOverallAbsF": 3.2
     },
     {
       "provider": "nws",
-      "daysScored": 1,
-      "meanOverallAbsF": 8.8
+      "daysScored": 2,
+      "meanOverallAbsF": 5.7
     }
   ]
 }
