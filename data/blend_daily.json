@@ -4,146 +4,113 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-08T16:57:04.464-05:00",
+  "generatedAt": "2026-12-09T19:54:37.965-05:00",
   "days": [
     {
-      "date": "2026-12-08",
-      "blendedHighF": 52.2,
-      "blendedLowF": 34.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 7.7,
+      "date": "2026-12-09",
+      "blendedHighF": 48.5,
+      "blendedLowF": 37.1,
+      "blendedPrecipProbability": 16.5,
+      "blendedWindMph": 4.4,
       "sources": {
         "nws": {
-          "highF": 53,
-          "lowF": 31,
-          "precipProbability": 0,
-          "windMph": 3
+          "highF": null,
+          "lowF": 38,
+          "precipProbability": 26,
+          "windMph": 0
         },
         "openMeteo": {
-          "highF": 53.4,
-          "lowF": 33,
-          "precipProbability": 0,
-          "windMph": 15.7
+          "highF": 48.8,
+          "lowF": 32.8,
+          "precipProbability": 7,
+          "windMph": 11.4
         },
         "metNo": {
-          "highF": 49.5,
-          "lowF": 40.5,
+          "highF": 46.4,
+          "lowF": 43.7,
           "precipProbability": null,
-          "windMph": 5.8
+          "windMph": 3.1
         },
         "dwdIcon": {
-          "highF": 52.8,
+          "highF": 50.2,
           "lowF": 33.8,
           "precipProbability": null,
-          "windMph": 6.1
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "blendedHighF": 52.9,
-      "blendedLowF": 35.9,
-      "blendedPrecipProbability": 8.5,
-      "blendedWindMph": 6.5,
-      "sources": {
-        "nws": {
-          "highF": 55,
-          "lowF": 36,
-          "precipProbability": 10,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "highF": 51.8,
-          "lowF": 34.9,
-          "precipProbability": 7,
-          "windMph": 12.1
-        },
-        "metNo": {
-          "highF": 52.3,
-          "lowF": 38.1,
-          "precipProbability": null,
-          "windMph": 7.4
-        },
-        "dwdIcon": {
-          "highF": 52.6,
-          "lowF": 34.6,
-          "precipProbability": null,
-          "windMph": 3.3
+          "windMph": 3.1
         }
       }
     },
     {
       "date": "2026-12-10",
-      "blendedHighF": 56.1,
-      "blendedLowF": 41.1,
-      "blendedPrecipProbability": 69.5,
-      "blendedWindMph": 7.1,
+      "blendedHighF": 55.5,
+      "blendedLowF": 40.5,
+      "blendedPrecipProbability": 48.5,
+      "blendedWindMph": 5.6,
       "sources": {
         "nws": {
-          "highF": 57,
+          "highF": 58,
           "lowF": 36,
-          "precipProbability": 77,
-          "windMph": 9
+          "precipProbability": 58,
+          "windMph": 5
         },
         "openMeteo": {
-          "highF": 54.1,
-          "lowF": 44.6,
-          "precipProbability": 62,
-          "windMph": 8.5
+          "highF": 53.9,
+          "lowF": 40.7,
+          "precipProbability": 39,
+          "windMph": 8.7
         },
         "metNo": {
-          "highF": 56.7,
-          "lowF": 42.1,
+          "highF": 55.8,
+          "lowF": 43,
           "precipProbability": null,
-          "windMph": 6.7
+          "windMph": 5.8
         },
         "dwdIcon": {
-          "highF": 56.5,
-          "lowF": 41.7,
+          "highF": 54.2,
+          "lowF": 42.4,
           "precipProbability": null,
-          "windMph": 4
+          "windMph": 2.9
         }
       }
     },
     {
       "date": "2026-12-11",
-      "blendedHighF": 52.6,
-      "blendedLowF": 36.5,
-      "blendedPrecipProbability": 58.5,
-      "blendedWindMph": 16.8,
+      "blendedHighF": 52.9,
+      "blendedLowF": 35.3,
+      "blendedPrecipProbability": 31.5,
+      "blendedWindMph": 17.3,
       "sources": {
         "nws": {
-          "highF": 54,
-          "lowF": 27,
-          "precipProbability": 55,
-          "windMph": 16
+          "highF": 55,
+          "lowF": 25,
+          "precipProbability": 11,
+          "windMph": 15
         },
         "openMeteo": {
           "highF": 51.8,
-          "lowF": 42,
-          "precipProbability": 62,
-          "windMph": 24.4
+          "lowF": 40.6,
+          "precipProbability": 52,
+          "windMph": 28
         },
         "metNo": {
-          "highF": 51.4,
-          "lowF": 40.3,
+          "highF": 52.3,
+          "lowF": 39.4,
           "precipProbability": null,
-          "windMph": 14.1
+          "windMph": 14.3
         },
         "dwdIcon": {
-          "highF": 53.2,
-          "lowF": 36.6,
+          "highF": 52.3,
+          "lowF": 36,
           "precipProbability": null,
-          "windMph": 12.6
+          "windMph": 12
         }
       }
     },
     {
       "date": "2026-12-12",
-      "blendedHighF": 51.5,
-      "blendedLowF": 33.4,
+      "blendedHighF": 50.9,
+      "blendedLowF": 32.9,
       "blendedPrecipProbability": 0,
-      "blendedWindMph": 9.3,
+      "blendedWindMph": 8.8,
       "sources": {
         "nws": {
           "highF": 55,
@@ -152,88 +119,121 @@
           "windMph": 3
         },
         "openMeteo": {
-          "highF": 51.1,
+          "highF": 52,
           "lowF": 38.6,
           "precipProbability": 0,
-          "windMph": 21.7
+          "windMph": 20.1
         },
         "metNo": {
-          "highF": 49.5,
-          "lowF": 33.1,
+          "highF": 47.5,
+          "lowF": 31.8,
           "precipProbability": null,
-          "windMph": 7.4
+          "windMph": 6.7
         },
         "dwdIcon": {
-          "highF": 50.3,
-          "lowF": 31.9,
+          "highF": 48.9,
+          "lowF": 31.3,
           "precipProbability": null,
-          "windMph": 5.2
+          "windMph": 5.5
         }
       }
     },
     {
       "date": "2026-12-13",
-      "blendedHighF": 56.6,
-      "blendedLowF": 38.2,
-      "blendedPrecipProbability": 39.5,
-      "blendedWindMph": 10.2,
+      "blendedHighF": 56.4,
+      "blendedLowF": 39.3,
+      "blendedPrecipProbability": 43.5,
+      "blendedWindMph": 11.7,
       "sources": {
         "nws": {
-          "highF": 62,
-          "lowF": 44,
-          "precipProbability": 60,
-          "windMph": 8
+          "highF": 61,
+          "lowF": 46,
+          "precipProbability": 67,
+          "windMph": 10
         },
         "openMeteo": {
-          "highF": 54.7,
-          "lowF": 40.2,
-          "precipProbability": 19,
-          "windMph": 19.9
+          "highF": 56.1,
+          "lowF": 43.4,
+          "precipProbability": 20,
+          "windMph": 23.9
         },
         "metNo": {
-          "highF": 54.5,
-          "lowF": 35.8,
+          "highF": 54,
+          "lowF": 34.7,
           "precipProbability": null,
-          "windMph": 6.5
+          "windMph": 7.6
         },
         "dwdIcon": {
-          "highF": 55.3,
-          "lowF": 32.9,
+          "highF": 54.4,
+          "lowF": 33.2,
           "precipProbability": null,
-          "windMph": 6.5
+          "windMph": 5.1
         }
       }
     },
     {
       "date": "2026-12-14",
-      "blendedHighF": 65.2,
-      "blendedLowF": 45.8,
-      "blendedPrecipProbability": 78.5,
-      "blendedWindMph": 26.2,
+      "blendedHighF": 63.5,
+      "blendedLowF": 49.8,
+      "blendedPrecipProbability": 92,
+      "blendedWindMph": 20.7,
       "sources": {
         "nws": {
-          "highF": 68,
+          "highF": 66,
           "lowF": 46,
-          "precipProbability": 87,
-          "windMph": 16
+          "precipProbability": 95,
+          "windMph": 18
         },
         "openMeteo": {
-          "highF": 65.4,
-          "lowF": 48.1,
-          "precipProbability": 70,
-          "windMph": 58.8
+          "highF": 63.4,
+          "lowF": 52.3,
+          "precipProbability": 89,
+          "windMph": 44.1
         },
         "metNo": {
-          "highF": 63.5,
-          "lowF": 44.8,
+          "highF": 62.2,
+          "lowF": 54.1,
           "precipProbability": null,
-          "windMph": 18.8
+          "windMph": 8.9
         },
         "dwdIcon": {
-          "highF": 63.7,
+          "highF": 62.4,
+          "lowF": 46.8,
+          "precipProbability": null,
+          "windMph": 11.9
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "blendedHighF": 56.1,
+      "blendedLowF": 40.4,
+      "blendedPrecipProbability": 41,
+      "blendedWindMph": 17.9,
+      "sources": {
+        "nws": {
+          "highF": 59,
+          "lowF": 35,
+          "precipProbability": 33,
+          "windMph": 10
+        },
+        "openMeteo": {
+          "highF": 63.8,
+          "lowF": 39.8,
+          "precipProbability": 49,
+          "windMph": 47.2
+        },
+        "metNo": {
+          "highF": 47.8,
           "lowF": 44.4,
           "precipProbability": null,
-          "windMph": 11.1
+          "windMph": 8.7
+        },
+        "dwdIcon": {
+          "highF": 53.7,
+          "lowF": 42.6,
+          "precipProbability": null,
+          "windMph": 5.5
         }
       }
     }
