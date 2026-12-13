@@ -4,68 +4,16 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-11T22:23:51.929-05:00",
+  "generatedAt": "2026-12-12T21:01:15.153-05:00",
   "days": [
-    {
-      "date": "2026-12-11",
-      "sources": {
-        "nws": {
-          "date": "2026-12-11",
-          "summary": "Clear",
-          "precipProbability": 0,
-          "windMph": 7,
-          "rain": false,
-          "snow": false,
-          "thunder": false
-        },
-        "openMeteo": {
-          "date": "2026-12-11",
-          "summary": "Overcast",
-          "precipProbability": 20,
-          "windMph": 26.6,
-          "rain": false,
-          "snow": false,
-          "thunder": false
-        },
-        "metNo": {
-          "date": "2026-12-11",
-          "summary": "Clearsky Night",
-          "precipProbability": null,
-          "windMph": 7.6,
-          "rain": false,
-          "snow": false,
-          "thunder": false
-        },
-        "dwdIcon": {
-          "date": "2026-12-11",
-          "summary": "Rain showers",
-          "precipProbability": null,
-          "windMph": 12,
-          "rain": true,
-          "snow": false,
-          "thunder": false,
-          "precipExpected": true
-        }
-      },
-      "consensus": {
-        "rainSignal": "weak",
-        "snowSignal": "off",
-        "thunderSignal": "off",
-        "avgPrecipProbability": 10,
-        "avgWindMph": 13.3,
-        "windSignal": "medium",
-        "summary": "Mostly quiet signal"
-      },
-      "writeup": "It looks breezy to windy with temperatures near 49° / 36°."
-    },
     {
       "date": "2026-12-12",
       "sources": {
         "nws": {
           "date": "2026-12-12",
-          "summary": "Sunny",
-          "precipProbability": 0,
-          "windMph": 5,
+          "summary": "Partly Cloudy",
+          "precipProbability": 1,
+          "windMph": 3,
           "rain": false,
           "snow": false,
           "thunder": false
@@ -73,17 +21,17 @@
         "openMeteo": {
           "date": "2026-12-12",
           "summary": "Overcast",
-          "precipProbability": 1,
-          "windMph": 13.2,
+          "precipProbability": 0,
+          "windMph": 11.2,
           "rain": false,
           "snow": false,
           "thunder": false
         },
         "metNo": {
           "date": "2026-12-12",
-          "summary": "Clearsky Night",
+          "summary": "Fair Night",
           "precipProbability": null,
-          "windMph": 7.8,
+          "windMph": 6.9,
           "rain": false,
           "snow": false,
           "thunder": false
@@ -92,7 +40,7 @@
           "date": "2026-12-12",
           "summary": "Overcast",
           "precipProbability": null,
-          "windMph": 4.6,
+          "windMph": 4.2,
           "rain": false,
           "snow": false,
           "thunder": false,
@@ -104,11 +52,11 @@
         "snowSignal": "off",
         "thunderSignal": "off",
         "avgPrecipProbability": 0.5,
-        "avgWindMph": 7.7,
-        "windSignal": "weak",
+        "avgWindMph": 6.3,
+        "windSignal": "off",
         "summary": "Mostly quiet signal"
       },
-      "writeup": "Weather looks fairly quiet with temperatures near 51° / 33°."
+      "writeup": "Weather looks fairly quiet with temperatures near 49° / 34°."
     },
     {
       "date": "2026-12-13",
@@ -116,18 +64,18 @@
         "nws": {
           "date": "2026-12-13",
           "summary": "Partly Sunny",
-          "precipProbability": 65,
-          "windMph": 9,
+          "precipProbability": 51,
+          "windMph": 8,
           "rain": true,
           "snow": false,
           "thunder": false
         },
         "openMeteo": {
           "date": "2026-12-13",
-          "summary": "Overcast",
-          "precipProbability": 39,
-          "windMph": 31.1,
-          "rain": false,
+          "summary": "Light rain",
+          "precipProbability": 4,
+          "windMph": 20.6,
+          "rain": true,
           "snow": false,
           "thunder": false
         },
@@ -136,7 +84,7 @@
           "summary": "Clearsky Night",
           "precipProbability": null,
           "windMph": 9.2,
-          "rain": true,
+          "rain": false,
           "snow": false,
           "thunder": false
         },
@@ -144,7 +92,7 @@
           "date": "2026-12-13",
           "summary": "Overcast",
           "precipProbability": null,
-          "windMph": 6.1,
+          "windMph": 6.3,
           "rain": false,
           "snow": false,
           "thunder": false,
@@ -155,12 +103,12 @@
         "rainSignal": "medium",
         "snowSignal": "off",
         "thunderSignal": "off",
-        "avgPrecipProbability": 52,
-        "avgWindMph": 13.9,
-        "windSignal": "strong",
+        "avgPrecipProbability": 27.5,
+        "avgWindMph": 11,
+        "windSignal": "medium",
         "summary": "Rain signal present"
       },
-      "writeup": "Showers look likely with temperatures near 59° / 40° and about 52% average precipitation signal."
+      "writeup": "Showers look likely with temperatures near 59° / 39°."
     },
     {
       "date": "2026-12-14",
@@ -168,7 +116,7 @@
         "nws": {
           "date": "2026-12-14",
           "summary": "Rain Showers",
-          "precipProbability": 98,
+          "precipProbability": 100,
           "windMph": 16,
           "rain": true,
           "snow": false,
@@ -176,18 +124,18 @@
         },
         "openMeteo": {
           "date": "2026-12-14",
-          "summary": "Rain showers",
-          "precipProbability": 96,
-          "windMph": 51.9,
+          "summary": "Light rain",
+          "precipProbability": 98,
+          "windMph": 46.3,
           "rain": true,
           "snow": false,
           "thunder": false
         },
         "metNo": {
           "date": "2026-12-14",
-          "summary": "Lightrain",
+          "summary": "Cloudy",
           "precipProbability": null,
-          "windMph": 16.3,
+          "windMph": 14.8,
           "rain": true,
           "snow": false,
           "thunder": false
@@ -196,7 +144,7 @@
           "date": "2026-12-14",
           "summary": "Light rain",
           "precipProbability": null,
-          "windMph": 12.7,
+          "windMph": 11.3,
           "rain": true,
           "snow": false,
           "thunder": false,
@@ -207,12 +155,12 @@
         "rainSignal": "strong",
         "snowSignal": "off",
         "thunderSignal": "off",
-        "avgPrecipProbability": 97,
-        "avgWindMph": 24.2,
+        "avgPrecipProbability": 99,
+        "avgWindMph": 22.1,
         "windSignal": "strong",
         "summary": "Rain signal present"
       },
-      "writeup": "Showers look likely with temperatures near 65° / 55° and about 97% average precipitation signal plus wind around 24 mph."
+      "writeup": "Showers look likely with temperatures near 65° / 55° and about 99% average precipitation signal plus wind around 22 mph."
     },
     {
       "date": "2026-12-15",
@@ -220,17 +168,17 @@
         "nws": {
           "date": "2026-12-15",
           "summary": "Rain Showers Likely",
-          "precipProbability": 56,
-          "windMph": 14,
+          "precipProbability": 71,
+          "windMph": 12,
           "rain": true,
           "snow": false,
-          "thunder": false
+          "thunder": true
         },
         "openMeteo": {
           "date": "2026-12-15",
-          "summary": "Dense drizzle",
-          "precipProbability": 24,
-          "windMph": 37.6,
+          "summary": "Drizzle",
+          "precipProbability": 60,
+          "windMph": 38.3,
           "rain": true,
           "snow": false,
           "thunder": false
@@ -239,59 +187,59 @@
           "date": "2026-12-15",
           "summary": "Cloudy",
           "precipProbability": null,
-          "windMph": 13,
+          "windMph": 12.8,
           "rain": false,
           "snow": false,
           "thunder": false
         },
         "dwdIcon": {
           "date": "2026-12-15",
-          "summary": "Overcast",
+          "summary": "Rain showers",
           "precipProbability": null,
-          "windMph": 10.9,
-          "rain": false,
+          "windMph": 11.4,
+          "rain": true,
           "snow": false,
           "thunder": false,
           "precipExpected": true
         }
       },
       "consensus": {
-        "rainSignal": "medium",
+        "rainSignal": "strong",
         "snowSignal": "off",
-        "thunderSignal": "off",
-        "avgPrecipProbability": 40,
-        "avgWindMph": 18.9,
+        "thunderSignal": "weak",
+        "avgPrecipProbability": 65.5,
+        "avgWindMph": 18.6,
         "windSignal": "strong",
         "summary": "Rain signal present"
       },
-      "writeup": "Showers look likely with temperatures near 66° / 41° and about 40% average precipitation signal plus wind around 19 mph. A sharp cooler turn follows the next day."
+      "writeup": "Showers look likely with temperatures near 68° / 48° and about 66% average precipitation signal plus wind around 19 mph. A sharp cooler turn follows the next day."
     },
     {
       "date": "2026-12-16",
       "sources": {
         "nws": {
           "date": "2026-12-16",
-          "summary": "Sunny",
-          "precipProbability": 2,
-          "windMph": 14,
-          "rain": false,
+          "summary": "Slight Chance Rain Showers then Mostly Sunny",
+          "precipProbability": 18,
+          "windMph": 15,
+          "rain": true,
           "snow": false,
           "thunder": false
         },
         "openMeteo": {
           "date": "2026-12-16",
-          "summary": "Snow showers",
-          "precipProbability": 23,
-          "windMph": 22.6,
+          "summary": "Overcast",
+          "precipProbability": 47,
+          "windMph": 18.1,
           "rain": false,
-          "snow": true,
+          "snow": false,
           "thunder": false
         },
         "metNo": {
           "date": "2026-12-16",
           "summary": "Cloudy",
           "precipProbability": null,
-          "windMph": 9.6,
+          "windMph": 12.1,
           "rain": false,
           "snow": false,
           "thunder": false
@@ -300,7 +248,7 @@
           "date": "2026-12-16",
           "summary": "Partly cloudy",
           "precipProbability": null,
-          "windMph": 9.4,
+          "windMph": 12.1,
           "rain": false,
           "snow": false,
           "thunder": false,
@@ -308,15 +256,15 @@
         }
       },
       "consensus": {
-        "rainSignal": "off",
-        "snowSignal": "weak",
+        "rainSignal": "weak",
+        "snowSignal": "off",
         "thunderSignal": "off",
-        "avgPrecipProbability": 12.5,
-        "avgWindMph": 13.9,
-        "windSignal": "medium",
+        "avgPrecipProbability": 32.5,
+        "avgWindMph": 14.3,
+        "windSignal": "weak",
         "summary": "Mostly quiet signal"
       },
-      "writeup": "It looks breezy to windy with temperatures near 45° / 33°."
+      "writeup": "Weather looks fairly quiet with temperatures near 48° / 33°."
     },
     {
       "date": "2026-12-17",
@@ -324,7 +272,7 @@
         "nws": {
           "date": "2026-12-17",
           "summary": "Sunny",
-          "precipProbability": 12,
+          "precipProbability": 9,
           "windMph": 9,
           "rain": false,
           "snow": false,
@@ -332,9 +280,9 @@
         },
         "openMeteo": {
           "date": "2026-12-17",
-          "summary": "Overcast",
-          "precipProbability": 4,
-          "windMph": 26.2,
+          "summary": "Mainly clear",
+          "precipProbability": 5,
+          "windMph": 25.3,
           "rain": false,
           "snow": false,
           "thunder": false
@@ -343,17 +291,69 @@
           "date": "2026-12-17",
           "summary": "Clearsky Night",
           "precipProbability": null,
-          "windMph": 5.4,
+          "windMph": 7.6,
           "rain": false,
           "snow": false,
           "thunder": false
         },
         "dwdIcon": {
           "date": "2026-12-17",
-          "summary": "Light rain",
+          "summary": "Overcast",
           "precipProbability": null,
-          "windMph": 6.9,
+          "windMph": 5.9,
+          "rain": false,
+          "snow": false,
+          "thunder": false,
+          "precipExpected": false
+        }
+      },
+      "consensus": {
+        "rainSignal": "off",
+        "snowSignal": "off",
+        "thunderSignal": "off",
+        "avgPrecipProbability": 7,
+        "avgWindMph": 12,
+        "windSignal": "medium",
+        "summary": "Mostly quiet signal"
+      },
+      "writeup": "It looks breezy to windy with temperatures near 47° / 31°."
+    },
+    {
+      "date": "2026-12-18",
+      "sources": {
+        "nws": {
+          "date": "2026-12-18",
+          "summary": "Slight Chance Rain Showers",
+          "precipProbability": 15,
+          "windMph": 10,
           "rain": true,
+          "snow": false,
+          "thunder": false
+        },
+        "openMeteo": {
+          "date": "2026-12-18",
+          "summary": "Partly cloudy",
+          "precipProbability": 11,
+          "windMph": 26.8,
+          "rain": false,
+          "snow": false,
+          "thunder": false
+        },
+        "metNo": {
+          "date": "2026-12-18",
+          "summary": "Partlycloudy Night",
+          "precipProbability": null,
+          "windMph": 11.6,
+          "rain": false,
+          "snow": false,
+          "thunder": false
+        },
+        "dwdIcon": {
+          "date": "2026-12-18",
+          "summary": "Overcast",
+          "precipProbability": null,
+          "windMph": 5.6,
+          "rain": false,
           "snow": false,
           "thunder": false,
           "precipExpected": true
@@ -363,12 +363,12 @@
         "rainSignal": "weak",
         "snowSignal": "off",
         "thunderSignal": "off",
-        "avgPrecipProbability": 8,
-        "avgWindMph": 11.9,
+        "avgPrecipProbability": 13,
+        "avgWindMph": 13.5,
         "windSignal": "medium",
         "summary": "Mostly quiet signal"
       },
-      "writeup": "It looks breezy to windy with temperatures near 48° / 30°."
+      "writeup": "It looks breezy to windy with temperatures near 49° / 33°."
     }
   ]
 }

@@ -4,18 +4,18 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-11T22:23:51.929-05:00",
+  "generatedAt": "2026-12-12T21:01:15.153-05:00",
   "hours": [
     {
-      "timeISO": "2026-12-11T22:00:00.000-05:00",
+      "timeISO": "2026-12-12T21:00:00.000-05:00",
       "blendedTempF": 40,
       "blendedPrecipProbability": 0,
-      "blendedWindMph": 7,
+      "blendedWindMph": 3,
       "sources": {
         "nws": {
           "tempF": 40,
           "precipProbability": 0,
-          "windMph": 7
+          "windMph": 3
         },
         "openMeteo": null,
         "metNo": null,
@@ -23,893 +23,249 @@
       }
     },
     {
-      "timeISO": "2026-12-11T23:00:00.000-05:00",
-      "blendedTempF": 38.7,
+      "timeISO": "2026-12-12T22:00:00.000-05:00",
+      "blendedTempF": 39.9,
       "blendedPrecipProbability": 0,
-      "blendedWindMph": 5.8,
+      "blendedWindMph": 4.2,
       "sources": {
         "nws": {
-          "tempF": 38,
+          "tempF": 39,
           "precipProbability": 0,
-          "windMph": 7
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 39.8,
+          "tempF": 37.6,
           "precipProbability": 0,
           "windMph": 3.7
         },
         "metNo": {
-          "tempF": 38.7,
+          "tempF": 41.2,
           "precipProbability": null,
-          "windMph": 7.6
+          "windMph": 6.9
         },
         "dwdIcon": {
-          "tempF": 38.1,
-          "precipProbability": null,
-          "windMph": 5
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T00:00:00.000-05:00",
-      "blendedTempF": 37.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 6,
-      "sources": {
-        "nws": {
-          "tempF": 37,
-          "precipProbability": 0,
-          "windMph": 7
-        },
-        "openMeteo": {
-          "tempF": 38.4,
-          "precipProbability": 0,
-          "windMph": 4.7
-        },
-        "metNo": {
-          "tempF": 37.9,
-          "precipProbability": null,
-          "windMph": 7.8
-        },
-        "dwdIcon": {
-          "tempF": 37.1,
-          "precipProbability": null,
-          "windMph": 4.6
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T01:00:00.000-05:00",
-      "blendedTempF": 36.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 5,
-      "sources": {
-        "nws": {
-          "tempF": 35,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 38,
-          "precipProbability": 0,
-          "windMph": 5.4
-        },
-        "metNo": {
-          "tempF": 37.4,
-          "precipProbability": null,
-          "windMph": 7.4
-        },
-        "dwdIcon": {
-          "tempF": 36,
-          "precipProbability": null,
-          "windMph": 4.1
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T02:00:00.000-05:00",
-      "blendedTempF": 35.4,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.4,
-      "sources": {
-        "nws": {
-          "tempF": 34,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 36.1,
-          "precipProbability": 0,
-          "windMph": 4.4
-        },
-        "metNo": {
-          "tempF": 36.5,
-          "precipProbability": null,
-          "windMph": 6.7
-        },
-        "dwdIcon": {
-          "tempF": 35,
-          "precipProbability": null,
-          "windMph": 3.4
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T03:00:00.000-05:00",
-      "blendedTempF": 34.3,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.1,
-      "sources": {
-        "nws": {
-          "tempF": 33,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 34.5,
-          "precipProbability": 0,
-          "windMph": 3.5
-        },
-        "metNo": {
-          "tempF": 35.6,
-          "precipProbability": null,
-          "windMph": 6.5
-        },
-        "dwdIcon": {
-          "tempF": 34.1,
-          "precipProbability": null,
-          "windMph": 3.4
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T04:00:00.000-05:00",
-      "blendedTempF": 33.5,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.1,
-      "sources": {
-        "nws": {
-          "tempF": 32,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 33.4,
-          "precipProbability": 0,
-          "windMph": 4.1
-        },
-        "metNo": {
-          "tempF": 35.1,
-          "precipProbability": null,
-          "windMph": 6
-        },
-        "dwdIcon": {
-          "tempF": 33.5,
+          "tempF": 41.9,
           "precipProbability": null,
           "windMph": 3.1
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T05:00:00.000-05:00",
-      "blendedTempF": 33,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4,
-      "sources": {
-        "nws": {
-          "tempF": 31,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 33.2,
-          "precipProbability": 0,
-          "windMph": 5.1
-        },
-        "metNo": {
-          "tempF": 34.5,
-          "precipProbability": null,
-          "windMph": 5.8
-        },
-        "dwdIcon": {
-          "tempF": 33.2,
-          "precipProbability": null,
-          "windMph": 2.9
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T06:00:00.000-05:00",
-      "blendedTempF": 32.7,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 3.5,
-      "sources": {
-        "nws": {
-          "tempF": 31,
-          "precipProbability": 0,
-          "windMph": 1
-        },
-        "openMeteo": {
-          "tempF": 32.6,
-          "precipProbability": 0,
-          "windMph": 4.9
-        },
-        "metNo": {
-          "tempF": 34,
-          "precipProbability": null,
-          "windMph": 5.4
-        },
-        "dwdIcon": {
-          "tempF": 33.2,
-          "precipProbability": null,
-          "windMph": 2.5
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T07:00:00.000-05:00",
-      "blendedTempF": 32.4,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 3,
-      "sources": {
-        "nws": {
-          "tempF": 31,
-          "precipProbability": 0,
-          "windMph": 1
-        },
-        "openMeteo": {
-          "tempF": 32.1,
-          "precipProbability": 0,
-          "windMph": 3.9
-        },
-        "metNo": {
-          "tempF": 33.3,
-          "precipProbability": null,
-          "windMph": 4.9
-        },
-        "dwdIcon": {
-          "tempF": 33.1,
-          "precipProbability": null,
-          "windMph": 2.3
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T08:00:00.000-05:00",
-      "blendedTempF": 33.2,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 2.7,
-      "sources": {
-        "nws": {
-          "tempF": 32,
-          "precipProbability": 0,
-          "windMph": 1
-        },
-        "openMeteo": {
-          "tempF": 33,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "metNo": {
-          "tempF": 34.7,
-          "precipProbability": null,
-          "windMph": 4.5
-        },
-        "dwdIcon": {
-          "tempF": 33.1,
-          "precipProbability": null,
-          "windMph": 2.3
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T09:00:00.000-05:00",
-      "blendedTempF": 38.2,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 1.5,
-      "sources": {
-        "nws": {
-          "tempF": 39,
-          "precipProbability": 0,
-          "windMph": 0
-        },
-        "openMeteo": {
-          "tempF": 38.1,
-          "precipProbability": 0,
-          "windMph": 0.8
-        },
-        "metNo": {
-          "tempF": 39,
-          "precipProbability": null,
-          "windMph": 3.8
-        },
-        "dwdIcon": {
-          "tempF": 36.7,
-          "precipProbability": null,
-          "windMph": 1.6
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T10:00:00.000-05:00",
-      "blendedTempF": 43.1,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 1.4,
-      "sources": {
-        "nws": {
-          "tempF": 43,
-          "precipProbability": 0,
-          "windMph": 0
-        },
-        "openMeteo": {
-          "tempF": 43,
-          "precipProbability": 0,
-          "windMph": 1.4
-        },
-        "metNo": {
-          "tempF": 44.2,
-          "precipProbability": null,
-          "windMph": 2
-        },
-        "dwdIcon": {
-          "tempF": 42.3,
-          "precipProbability": null,
-          "windMph": 2.2
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T11:00:00.000-05:00",
-      "blendedTempF": 46.9,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 2.3,
-      "sources": {
-        "nws": {
-          "tempF": 47,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 47,
-          "precipProbability": 0,
-          "windMph": 2.9
-        },
-        "metNo": {
-          "tempF": 46.8,
-          "precipProbability": null,
-          "windMph": 1.8
-        },
-        "dwdIcon": {
-          "tempF": 46.8,
-          "precipProbability": null,
-          "windMph": 2.5
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T12:00:00.000-05:00",
-      "blendedTempF": 48.4,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 2.6,
-      "sources": {
-        "nws": {
-          "tempF": 48,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 48.8,
-          "precipProbability": 0,
-          "windMph": 4.5
-        },
-        "metNo": {
-          "tempF": 48,
-          "precipProbability": null,
-          "windMph": 1.3
-        },
-        "dwdIcon": {
-          "tempF": 48.7,
-          "precipProbability": null,
-          "windMph": 2.4
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T13:00:00.000-05:00",
-      "blendedTempF": 49.7,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 3.3,
-      "sources": {
-        "nws": {
-          "tempF": 49,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 50.5,
-          "precipProbability": 0,
-          "windMph": 5.4
-        },
-        "metNo": {
-          "tempF": 49.1,
-          "precipProbability": null,
-          "windMph": 2
-        },
-        "dwdIcon": {
-          "tempF": 50,
-          "precipProbability": null,
-          "windMph": 2.7
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T14:00:00.000-05:00",
-      "blendedTempF": 50.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.2,
-      "sources": {
-        "nws": {
-          "tempF": 50,
-          "precipProbability": 0,
-          "windMph": 5
-        },
-        "openMeteo": {
-          "tempF": 51.7,
-          "precipProbability": 0,
-          "windMph": 5.9
-        },
-        "metNo": {
-          "tempF": 49.8,
-          "precipProbability": null,
-          "windMph": 2.7
-        },
-        "dwdIcon": {
-          "tempF": 50.7,
-          "precipProbability": null,
-          "windMph": 3.1
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T15:00:00.000-05:00",
-      "blendedTempF": 50.8,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.9,
-      "sources": {
-        "nws": {
-          "tempF": 51,
-          "precipProbability": 0,
-          "windMph": 5
-        },
-        "openMeteo": {
-          "tempF": 51.7,
-          "precipProbability": 0,
-          "windMph": 6.7
-        },
-        "metNo": {
-          "tempF": 50,
-          "precipProbability": null,
-          "windMph": 3.8
-        },
-        "dwdIcon": {
-          "tempF": 50.7,
-          "precipProbability": null,
-          "windMph": 4.1
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T16:00:00.000-05:00",
-      "blendedTempF": 49.8,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.1,
-      "sources": {
-        "nws": {
-          "tempF": 50,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 51,
-          "precipProbability": 0,
-          "windMph": 5.9
-        },
-        "metNo": {
-          "tempF": 48.6,
-          "precipProbability": null,
-          "windMph": 3.1
-        },
-        "dwdIcon": {
-          "tempF": 49.6,
-          "precipProbability": null,
-          "windMph": 4.3
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T17:00:00.000-05:00",
-      "blendedTempF": 46.1,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4,
-      "sources": {
-        "nws": {
-          "tempF": 48,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 46.4,
-          "precipProbability": 0,
-          "windMph": 4.7
-        },
-        "metNo": {
-          "tempF": 44.1,
-          "precipProbability": null,
-          "windMph": 4.7
-        },
-        "dwdIcon": {
-          "tempF": 46,
-          "precipProbability": null,
-          "windMph": 3.4
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T18:00:00.000-05:00",
-      "blendedTempF": 43.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.2,
-      "sources": {
-        "nws": {
-          "tempF": 45,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 43.2,
-          "precipProbability": 0,
-          "windMph": 4.6
-        },
-        "metNo": {
-          "tempF": 42.8,
-          "precipProbability": null,
-          "windMph": 6.3
-        },
-        "dwdIcon": {
-          "tempF": 43.4,
-          "precipProbability": null,
-          "windMph": 2.9
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T19:00:00.000-05:00",
-      "blendedTempF": 41.6,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 3.9,
-      "sources": {
-        "nws": {
-          "tempF": 41,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 41.4,
-          "precipProbability": 0,
-          "windMph": 4.8
-        },
-        "metNo": {
-          "tempF": 42.4,
-          "precipProbability": null,
-          "windMph": 5.6
-        },
-        "dwdIcon": {
-          "tempF": 41.6,
-          "precipProbability": null,
-          "windMph": 3
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T20:00:00.000-05:00",
-      "blendedTempF": 40.4,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 3.7,
-      "sources": {
-        "nws": {
-          "tempF": 39,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 40.3,
-          "precipProbability": 0,
-          "windMph": 4.1
-        },
-        "metNo": {
-          "tempF": 41.4,
-          "precipProbability": null,
-          "windMph": 5.6
-        },
-        "dwdIcon": {
-          "tempF": 41.1,
-          "precipProbability": null,
-          "windMph": 3.2
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T21:00:00.000-05:00",
-      "blendedTempF": 40.3,
-      "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4,
-      "sources": {
-        "nws": {
-          "tempF": 39,
-          "precipProbability": 0,
-          "windMph": 2
-        },
-        "openMeteo": {
-          "tempF": 40.3,
-          "precipProbability": 1,
-          "windMph": 4.5
-        },
-        "metNo": {
-          "tempF": 40.3,
-          "precipProbability": null,
-          "windMph": 6
-        },
-        "dwdIcon": {
-          "tempF": 41.4,
-          "precipProbability": null,
-          "windMph": 3.6
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-12T22:00:00.000-05:00",
-      "blendedTempF": 40,
-      "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.6,
-      "sources": {
-        "nws": {
-          "tempF": 38,
-          "precipProbability": 0,
-          "windMph": 3
-        },
-        "openMeteo": {
-          "tempF": 40.4,
-          "precipProbability": 1,
-          "windMph": 4.7
-        },
-        "metNo": {
-          "tempF": 40.1,
-          "precipProbability": null,
-          "windMph": 6.7
-        },
-        "dwdIcon": {
-          "tempF": 41.5,
-          "precipProbability": null,
-          "windMph": 4
         }
       }
     },
     {
       "timeISO": "2026-12-12T23:00:00.000-05:00",
-      "blendedTempF": 39.6,
-      "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.6,
+      "blendedTempF": 39.4,
+      "blendedPrecipProbability": 0,
+      "blendedWindMph": 4.3,
       "sources": {
         "nws": {
-          "tempF": 38,
+          "tempF": 39,
           "precipProbability": 0,
           "windMph": 3
         },
         "openMeteo": {
-          "tempF": 40.1,
-          "precipProbability": 1,
-          "windMph": 4.1
+          "tempF": 37.2,
+          "precipProbability": 0,
+          "windMph": 3.9
         },
         "metNo": {
-          "tempF": 39.4,
+          "tempF": 40.3,
           "precipProbability": null,
-          "windMph": 6.9
+          "windMph": 6.7
         },
         "dwdIcon": {
-          "tempF": 40.7,
+          "tempF": 41.1,
           "precipProbability": null,
-          "windMph": 4.3
+          "windMph": 3.4
         }
       }
     },
     {
       "timeISO": "2026-12-13T00:00:00.000-05:00",
       "blendedTempF": 39,
-      "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.5,
+      "blendedPrecipProbability": 0,
+      "blendedWindMph": 4.1,
       "sources": {
         "nws": {
-          "tempF": 37,
+          "tempF": 39,
           "precipProbability": 0,
-          "windMph": 2
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 39.1,
-          "precipProbability": 1,
-          "windMph": 5.4
+          "tempF": 36.8,
+          "precipProbability": 0,
+          "windMph": 3.2
         },
         "metNo": {
-          "tempF": 40.1,
+          "tempF": 39.7,
           "precipProbability": null,
           "windMph": 6.5
         },
         "dwdIcon": {
-          "tempF": 39.8,
+          "tempF": 40.4,
           "precipProbability": null,
-          "windMph": 4
+          "windMph": 3.8
         }
       }
     },
     {
       "timeISO": "2026-12-13T01:00:00.000-05:00",
-      "blendedTempF": 38.1,
+      "blendedTempF": 38.6,
       "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.2,
+      "blendedWindMph": 4.7,
       "sources": {
         "nws": {
-          "tempF": 35,
-          "precipProbability": 0,
-          "windMph": 2
+          "tempF": 38,
+          "precipProbability": 1,
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 39,
-          "precipProbability": 1,
-          "windMph": 4.2
+          "tempF": 36.2,
+          "precipProbability": 0,
+          "windMph": 5.2
         },
         "metNo": {
-          "tempF": 39.4,
+          "tempF": 40.3,
           "precipProbability": null,
-          "windMph": 6.9
+          "windMph": 6.7
         },
         "dwdIcon": {
-          "tempF": 39.1,
+          "tempF": 40,
           "precipProbability": null,
-          "windMph": 3.7
+          "windMph": 4
         }
       }
     },
     {
       "timeISO": "2026-12-13T02:00:00.000-05:00",
-      "blendedTempF": 38,
+      "blendedTempF": 37.7,
       "blendedPrecipProbability": 0.5,
       "blendedWindMph": 4.2,
       "sources": {
         "nws": {
-          "tempF": 35,
-          "precipProbability": 0,
-          "windMph": 2
+          "tempF": 37,
+          "precipProbability": 1,
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 39.3,
-          "precipProbability": 1,
-          "windMph": 4.3
+          "tempF": 35.5,
+          "precipProbability": 0,
+          "windMph": 4.5
         },
         "metNo": {
-          "tempF": 39,
+          "tempF": 38.8,
           "precipProbability": null,
-          "windMph": 6.9
+          "windMph": 6.5
         },
         "dwdIcon": {
-          "tempF": 38.5,
+          "tempF": 39.3,
           "precipProbability": null,
-          "windMph": 3.6
+          "windMph": 2.9
         }
       }
     },
     {
       "timeISO": "2026-12-13T03:00:00.000-05:00",
-      "blendedTempF": 37.3,
+      "blendedTempF": 37.2,
       "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 3.7,
+      "blendedWindMph": 3.9,
       "sources": {
         "nws": {
-          "tempF": 34,
-          "precipProbability": 0,
+          "tempF": 37,
+          "precipProbability": 1,
           "windMph": 2
         },
         "openMeteo": {
-          "tempF": 39,
-          "precipProbability": 1,
-          "windMph": 4.5
+          "tempF": 34.7,
+          "precipProbability": 0,
+          "windMph": 3.5
         },
         "metNo": {
-          "tempF": 38.1,
+          "tempF": 38.5,
           "precipProbability": null,
-          "windMph": 5.4
+          "windMph": 6.9
         },
         "dwdIcon": {
-          "tempF": 38.1,
+          "tempF": 38.6,
           "precipProbability": null,
-          "windMph": 3
+          "windMph": 3.1
         }
       }
     },
     {
       "timeISO": "2026-12-13T04:00:00.000-05:00",
-      "blendedTempF": 36.2,
-      "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.3,
+      "blendedTempF": 36.5,
+      "blendedPrecipProbability": 0,
+      "blendedWindMph": 4.1,
       "sources": {
         "nws": {
-          "tempF": 33,
+          "tempF": 36,
           "precipProbability": 0,
-          "windMph": 3
+          "windMph": 2
         },
         "openMeteo": {
-          "tempF": 37.3,
-          "precipProbability": 1,
-          "windMph": 5.1
+          "tempF": 34.2,
+          "precipProbability": 0,
+          "windMph": 4.7
         },
         "metNo": {
-          "tempF": 37.8,
+          "tempF": 37.6,
           "precipProbability": null,
-          "windMph": 6
+          "windMph": 6.3
         },
         "dwdIcon": {
-          "tempF": 36.8,
+          "tempF": 38,
           "precipProbability": null,
-          "windMph": 3
+          "windMph": 3.2
         }
       }
     },
     {
       "timeISO": "2026-12-13T05:00:00.000-05:00",
-      "blendedTempF": 35.9,
+      "blendedTempF": 35.6,
       "blendedPrecipProbability": 0.5,
-      "blendedWindMph": 4.2,
+      "blendedWindMph": 4,
       "sources": {
         "nws": {
-          "tempF": 34,
-          "precipProbability": 0,
-          "windMph": 3
+          "tempF": 35,
+          "precipProbability": 1,
+          "windMph": 2
         },
         "openMeteo": {
-          "tempF": 36.3,
-          "precipProbability": 1,
-          "windMph": 4.8
+          "tempF": 33.7,
+          "precipProbability": 0,
+          "windMph": 4.3
         },
         "metNo": {
-          "tempF": 37.2,
+          "tempF": 37,
           "precipProbability": null,
-          "windMph": 6.3
+          "windMph": 6.5
         },
         "dwdIcon": {
-          "tempF": 36.1,
+          "tempF": 36.8,
           "precipProbability": null,
-          "windMph": 2.8
+          "windMph": 3.3
         }
       }
     },
     {
       "timeISO": "2026-12-13T06:00:00.000-05:00",
-      "blendedTempF": 35.3,
+      "blendedTempF": 34.9,
       "blendedPrecipProbability": 0.5,
       "blendedWindMph": 4.2,
       "sources": {
         "nws": {
-          "tempF": 33,
-          "precipProbability": 0,
+          "tempF": 34,
+          "precipProbability": 1,
           "windMph": 3
         },
         "openMeteo": {
-          "tempF": 35.6,
-          "precipProbability": 1,
-          "windMph": 4
+          "tempF": 33.3,
+          "precipProbability": 0,
+          "windMph": 4.3
         },
         "metNo": {
-          "tempF": 36.9,
+          "tempF": 36.5,
           "precipProbability": null,
-          "windMph": 6.5
+          "windMph": 6.3
         },
         "dwdIcon": {
           "tempF": 35.8,
@@ -920,421 +276,1065 @@
     },
     {
       "timeISO": "2026-12-13T07:00:00.000-05:00",
-      "blendedTempF": 34.9,
+      "blendedTempF": 34.6,
       "blendedPrecipProbability": 1,
       "blendedWindMph": 4.3,
       "sources": {
         "nws": {
-          "tempF": 32,
-          "precipProbability": 0,
+          "tempF": 34,
+          "precipProbability": 1,
           "windMph": 3
         },
         "openMeteo": {
-          "tempF": 35.2,
-          "precipProbability": 2,
-          "windMph": 3
+          "tempF": 33,
+          "precipProbability": 1,
+          "windMph": 4.1
         },
         "metNo": {
-          "tempF": 36.5,
+          "tempF": 36.1,
           "precipProbability": null,
-          "windMph": 6.9
+          "windMph": 6.5
         },
         "dwdIcon": {
-          "tempF": 36,
+          "tempF": 35.2,
           "precipProbability": null,
-          "windMph": 4.3
+          "windMph": 3.4
         }
       }
     },
     {
       "timeISO": "2026-12-13T08:00:00.000-05:00",
-      "blendedTempF": 36,
+      "blendedTempF": 36.2,
       "blendedPrecipProbability": 1,
-      "blendedWindMph": 4.9,
+      "blendedWindMph": 4.4,
       "sources": {
         "nws": {
-          "tempF": 33,
-          "precipProbability": 0,
-          "windMph": 5
+          "tempF": 37,
+          "precipProbability": 1,
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 36.3,
-          "precipProbability": 2,
-          "windMph": 3.4
+          "tempF": 34.1,
+          "precipProbability": 1,
+          "windMph": 4.1
         },
         "metNo": {
-          "tempF": 37.9,
+          "tempF": 37.6,
           "precipProbability": null,
-          "windMph": 6.9
+          "windMph": 6.7
         },
         "dwdIcon": {
-          "tempF": 36.8,
+          "tempF": 36.2,
           "precipProbability": null,
-          "windMph": 4.1
+          "windMph": 3.8
         }
       }
     },
     {
       "timeISO": "2026-12-13T09:00:00.000-05:00",
-      "blendedTempF": 41.2,
-      "blendedPrecipProbability": 0,
+      "blendedTempF": 40.9,
+      "blendedPrecipProbability": 1,
       "blendedWindMph": 5.4,
       "sources": {
         "nws": {
-          "tempF": 40,
-          "precipProbability": 0,
+          "tempF": 41,
+          "precipProbability": 1,
           "windMph": 5
         },
         "openMeteo": {
-          "tempF": 41.3,
-          "precipProbability": 0,
-          "windMph": 6.5
+          "tempF": 39.7,
+          "precipProbability": 1,
+          "windMph": 5.8
         },
         "metNo": {
-          "tempF": 42.1,
+          "tempF": 41.7,
           "precipProbability": null,
-          "windMph": 5.6
+          "windMph": 5.8
         },
         "dwdIcon": {
-          "tempF": 41.2,
+          "tempF": 41.1,
           "precipProbability": null,
-          "windMph": 4.5
+          "windMph": 5.1
         }
       }
     },
     {
       "timeISO": "2026-12-13T10:00:00.000-05:00",
       "blendedTempF": 46.1,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 4.9,
+      "blendedPrecipProbability": 1.5,
+      "blendedWindMph": 5.7,
       "sources": {
         "nws": {
           "tempF": 46,
-          "precipProbability": 0,
-          "windMph": 5
+          "precipProbability": 2,
+          "windMph": 3
         },
         "openMeteo": {
           "tempF": 45.8,
-          "precipProbability": 0,
-          "windMph": 4.5
+          "precipProbability": 1,
+          "windMph": 8.1
         },
         "metNo": {
-          "tempF": 46.6,
+          "tempF": 46.4,
           "precipProbability": null,
-          "windMph": 4.9
+          "windMph": 5.8
         },
         "dwdIcon": {
-          "tempF": 46.1,
+          "tempF": 46.3,
           "precipProbability": null,
-          "windMph": 5.1
+          "windMph": 5.8
         }
       }
     },
     {
       "timeISO": "2026-12-13T11:00:00.000-05:00",
-      "blendedTempF": 50,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 5.3,
+      "blendedTempF": 50.3,
+      "blendedPrecipProbability": 1.5,
+      "blendedWindMph": 6.2,
       "sources": {
         "nws": {
-          "tempF": 49,
-          "precipProbability": 0,
+          "tempF": 50,
+          "precipProbability": 2,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 50.2,
+          "precipProbability": 1,
+          "windMph": 7.8
+        },
+        "metNo": {
+          "tempF": 50.7,
+          "precipProbability": null,
+          "windMph": 5.8
+        },
+        "dwdIcon": {
+          "tempF": 50.4,
+          "precipProbability": null,
+          "windMph": 6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T12:00:00.000-05:00",
+      "blendedTempF": 53.8,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 6.3,
+      "sources": {
+        "nws": {
+          "tempF": 53,
+          "precipProbability": 2,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 53.9,
+          "precipProbability": 2,
+          "windMph": 7.7
+        },
+        "metNo": {
+          "tempF": 54.1,
+          "precipProbability": null,
+          "windMph": 6.3
+        },
+        "dwdIcon": {
+          "tempF": 54.3,
+          "precipProbability": null,
+          "windMph": 6.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T13:00:00.000-05:00",
+      "blendedTempF": 56.5,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 6.5,
+      "sources": {
+        "nws": {
+          "tempF": 56,
+          "precipProbability": 2,
           "windMph": 6
         },
         "openMeteo": {
-          "tempF": 50.4,
-          "precipProbability": 0,
-          "windMph": 4.8
+          "tempF": 56.5,
+          "precipProbability": 2,
+          "windMph": 7.5
         },
         "metNo": {
-          "tempF": 50.9,
+          "tempF": 56.8,
           "precipProbability": null,
-          "windMph": 5.1
+          "windMph": 6.3
         },
         "dwdIcon": {
-          "tempF": 49.6,
+          "tempF": 56.7,
+          "precipProbability": null,
+          "windMph": 6.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T14:00:00.000-05:00",
+      "blendedTempF": 58,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 6.3,
+      "sources": {
+        "nws": {
+          "tempF": 57,
+          "precipProbability": 2,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 58.5,
+          "precipProbability": 2,
+          "windMph": 8
+        },
+        "metNo": {
+          "tempF": 58.6,
+          "precipProbability": null,
+          "windMph": 6
+        },
+        "dwdIcon": {
+          "tempF": 57.9,
+          "precipProbability": null,
+          "windMph": 6.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T15:00:00.000-05:00",
+      "blendedTempF": 58.5,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 5.9,
+      "sources": {
+        "nws": {
+          "tempF": 58,
+          "precipProbability": 2,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 58.7,
+          "precipProbability": 2,
+          "windMph": 7.6
+        },
+        "metNo": {
+          "tempF": 59,
+          "precipProbability": null,
+          "windMph": 5.8
+        },
+        "dwdIcon": {
+          "tempF": 58.1,
           "precipProbability": null,
           "windMph": 5.4
         }
       }
     },
     {
-      "timeISO": "2026-12-13T12:00:00.000-05:00",
-      "blendedTempF": 54,
-      "blendedPrecipProbability": 0,
-      "blendedWindMph": 6.3,
-      "sources": {
-        "nws": {
-          "tempF": 53,
-          "precipProbability": 0,
-          "windMph": 7
-        },
-        "openMeteo": {
-          "tempF": 55.7,
-          "precipProbability": 0,
-          "windMph": 8.2
-        },
-        "metNo": {
-          "tempF": 54.1,
-          "precipProbability": null,
-          "windMph": 4.9
-        },
-        "dwdIcon": {
-          "tempF": 53.1,
-          "precipProbability": null,
-          "windMph": 5.1
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-13T13:00:00.000-05:00",
-      "blendedTempF": 56.7,
-      "blendedPrecipProbability": 1,
-      "blendedWindMph": 6.5,
+      "timeISO": "2026-12-13T16:00:00.000-05:00",
+      "blendedTempF": 57,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 4.6,
       "sources": {
         "nws": {
           "tempF": 56,
           "precipProbability": 2,
-          "windMph": 7
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 58.4,
-          "precipProbability": 0,
-          "windMph": 8.6
+          "tempF": 57.2,
+          "precipProbability": 2,
+          "windMph": 6.5
         },
         "metNo": {
-          "tempF": 57.2,
-          "precipProbability": null,
-          "windMph": 5.8
-        },
-        "dwdIcon": {
-          "tempF": 55.1,
+          "tempF": 57.6,
           "precipProbability": null,
           "windMph": 4.7
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-13T14:00:00.000-05:00",
-      "blendedTempF": 57.7,
-      "blendedPrecipProbability": 1.5,
-      "blendedWindMph": 6.4,
-      "sources": {
-        "nws": {
-          "tempF": 56,
-          "precipProbability": 2,
-          "windMph": 7
-        },
-        "openMeteo": {
-          "tempF": 60.1,
-          "precipProbability": 1,
-          "windMph": 8.3
-        },
-        "metNo": {
-          "tempF": 58.8,
-          "precipProbability": null,
-          "windMph": 6
         },
         "dwdIcon": {
-          "tempF": 56,
+          "tempF": 57.3,
           "precipProbability": null,
           "windMph": 4.2
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-13T15:00:00.000-05:00",
-      "blendedTempF": 58.4,
-      "blendedPrecipProbability": 1.5,
-      "blendedWindMph": 5.6,
-      "sources": {
-        "nws": {
-          "tempF": 57,
-          "precipProbability": 2,
-          "windMph": 6
-        },
-        "openMeteo": {
-          "tempF": 61,
-          "precipProbability": 1,
-          "windMph": 6.1
-        },
-        "metNo": {
-          "tempF": 59.2,
-          "precipProbability": null,
-          "windMph": 5.8
-        },
-        "dwdIcon": {
-          "tempF": 56.4,
-          "precipProbability": null,
-          "windMph": 4.3
-        }
-      }
-    },
-    {
-      "timeISO": "2026-12-13T16:00:00.000-05:00",
-      "blendedTempF": 57.2,
-      "blendedPrecipProbability": 1.5,
-      "blendedWindMph": 4.5,
-      "sources": {
-        "nws": {
-          "tempF": 57,
-          "precipProbability": 2,
-          "windMph": 5
-        },
-        "openMeteo": {
-          "tempF": 59.2,
-          "precipProbability": 1,
-          "windMph": 4.2
-        },
-        "metNo": {
-          "tempF": 57,
-          "precipProbability": null,
-          "windMph": 5.1
-        },
-        "dwdIcon": {
-          "tempF": 55.5,
-          "precipProbability": null,
-          "windMph": 3.6
         }
       }
     },
     {
       "timeISO": "2026-12-13T17:00:00.000-05:00",
-      "blendedTempF": 54.8,
-      "blendedPrecipProbability": 1.5,
-      "blendedWindMph": 5.1,
+      "blendedTempF": 54.3,
+      "blendedPrecipProbability": 2,
+      "blendedWindMph": 4.2,
       "sources": {
         "nws": {
           "tempF": 55,
           "precipProbability": 2,
-          "windMph": 5
+          "windMph": 3
         },
         "openMeteo": {
-          "tempF": 56,
-          "precipProbability": 1,
-          "windMph": 5.1
+          "tempF": 54.5,
+          "precipProbability": 2,
+          "windMph": 4.5
         },
         "metNo": {
-          "tempF": 54,
+          "tempF": 53.2,
           "precipProbability": null,
-          "windMph": 6.7
+          "windMph": 6
         },
         "dwdIcon": {
-          "tempF": 54,
+          "tempF": 54.5,
           "precipProbability": null,
-          "windMph": 3.5
+          "windMph": 3.3
         }
       }
     },
     {
       "timeISO": "2026-12-13T18:00:00.000-05:00",
-      "blendedTempF": 53.5,
-      "blendedPrecipProbability": 1.5,
-      "blendedWindMph": 4.7,
+      "blendedTempF": 52.6,
+      "blendedPrecipProbability": 2.5,
+      "blendedWindMph": 4.4,
       "sources": {
         "nws": {
           "tempF": 53,
           "precipProbability": 2,
-          "windMph": 3
+          "windMph": 2
         },
         "openMeteo": {
-          "tempF": 54.6,
-          "precipProbability": 1,
-          "windMph": 4.8
+          "tempF": 52.8,
+          "precipProbability": 3,
+          "windMph": 5.7
         },
         "metNo": {
-          "tempF": 53.4,
+          "tempF": 52.5,
           "precipProbability": null,
-          "windMph": 7.4
+          "windMph": 6.9
         },
         "dwdIcon": {
-          "tempF": 52.8,
+          "tempF": 52.2,
           "precipProbability": null,
-          "windMph": 3.7
+          "windMph": 2.9
         }
       }
     },
     {
       "timeISO": "2026-12-13T19:00:00.000-05:00",
-      "blendedTempF": 52.5,
-      "blendedPrecipProbability": 6,
-      "blendedWindMph": 5.2,
+      "blendedTempF": 51.8,
+      "blendedPrecipProbability": 10.5,
+      "blendedWindMph": 4.1,
       "sources": {
         "nws": {
           "tempF": 51,
-          "precipProbability": 11,
-          "windMph": 3
+          "precipProbability": 17,
+          "windMph": 2
         },
         "openMeteo": {
-          "tempF": 53.8,
-          "precipProbability": 1,
-          "windMph": 6
+          "tempF": 52.1,
+          "precipProbability": 4,
+          "windMph": 4.1
         },
         "metNo": {
-          "tempF": 52.5,
+          "tempF": 52.2,
           "precipProbability": null,
-          "windMph": 7.2
+          "windMph": 7.4
         },
         "dwdIcon": {
-          "tempF": 52.8,
+          "tempF": 51.9,
           "precipProbability": null,
-          "windMph": 4.6
+          "windMph": 3
         }
       }
     },
     {
       "timeISO": "2026-12-13T20:00:00.000-05:00",
-      "blendedTempF": 52.7,
-      "blendedPrecipProbability": 25,
-      "blendedWindMph": 5.9,
+      "blendedTempF": 51.9,
+      "blendedPrecipProbability": 10.5,
+      "blendedWindMph": 4.1,
       "sources": {
         "nws": {
           "tempF": 51,
-          "precipProbability": 11,
+          "precipProbability": 17,
+          "windMph": 2
+        },
+        "openMeteo": {
+          "tempF": 51.9,
+          "precipProbability": 4,
+          "windMph": 2.3
+        },
+        "metNo": {
+          "tempF": 52.7,
+          "precipProbability": null,
+          "windMph": 8.1
+        },
+        "dwdIcon": {
+          "tempF": 51.9,
+          "precipProbability": null,
+          "windMph": 4.1
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T21:00:00.000-05:00",
+      "blendedTempF": 52.1,
+      "blendedPrecipProbability": 10.5,
+      "blendedWindMph": 4.4,
+      "sources": {
+        "nws": {
+          "tempF": 52,
+          "precipProbability": 18,
           "windMph": 3
         },
         "openMeteo": {
-          "tempF": 53.2,
-          "precipProbability": 39,
-          "windMph": 6.6
+          "tempF": 50.8,
+          "precipProbability": 3,
+          "windMph": 1.1
         },
         "metNo": {
-          "tempF": 53.4,
+          "tempF": 53.2,
           "precipProbability": null,
-          "windMph": 8.3
+          "windMph": 8.5
         },
         "dwdIcon": {
-          "tempF": 53.3,
+          "tempF": 52.3,
+          "precipProbability": null,
+          "windMph": 4.9
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T22:00:00.000-05:00",
+      "blendedTempF": 52.5,
+      "blendedPrecipProbability": 10.5,
+      "blendedWindMph": 5.2,
+      "sources": {
+        "nws": {
+          "tempF": 52,
+          "precipProbability": 18,
+          "windMph": 3
+        },
+        "openMeteo": {
+          "tempF": 50.6,
+          "precipProbability": 3,
+          "windMph": 4
+        },
+        "metNo": {
+          "tempF": 54.7,
+          "precipProbability": null,
+          "windMph": 8.9
+        },
+        "dwdIcon": {
+          "tempF": 52.6,
+          "precipProbability": null,
+          "windMph": 5
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-13T23:00:00.000-05:00",
+      "blendedTempF": 52.8,
+      "blendedPrecipProbability": 11,
+      "blendedWindMph": 5.7,
+      "sources": {
+        "nws": {
+          "tempF": 53,
+          "precipProbability": 18,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 51,
+          "precipProbability": 4,
+          "windMph": 2.7
+        },
+        "metNo": {
+          "tempF": 54.5,
+          "precipProbability": null,
+          "windMph": 9.2
+        },
+        "dwdIcon": {
+          "tempF": 52.8,
+          "precipProbability": null,
+          "windMph": 6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T00:00:00.000-05:00",
+      "blendedTempF": 52.9,
+      "blendedPrecipProbability": 11.5,
+      "blendedWindMph": 5.8,
+      "sources": {
+        "nws": {
+          "tempF": 53,
+          "precipProbability": 18,
+          "windMph": 5
+        },
+        "openMeteo": {
+          "tempF": 51.3,
+          "precipProbability": 5,
+          "windMph": 2.6
+        },
+        "metNo": {
+          "tempF": 54.5,
+          "precipProbability": null,
+          "windMph": 9.8
+        },
+        "dwdIcon": {
+          "tempF": 52.7,
+          "precipProbability": null,
+          "windMph": 5.9
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T01:00:00.000-05:00",
+      "blendedTempF": 53.5,
+      "blendedPrecipProbability": 18,
+      "blendedWindMph": 5.7,
+      "sources": {
+        "nws": {
+          "tempF": 54,
+          "precipProbability": 29,
+          "windMph": 6
+        },
+        "openMeteo": {
+          "tempF": 51.5,
+          "precipProbability": 7,
+          "windMph": 1.8
+        },
+        "metNo": {
+          "tempF": 55.8,
+          "precipProbability": null,
+          "windMph": 9.8
+        },
+        "dwdIcon": {
+          "tempF": 52.5,
+          "precipProbability": null,
+          "windMph": 5.2
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T02:00:00.000-05:00",
+      "blendedTempF": 53.5,
+      "blendedPrecipProbability": 18.5,
+      "blendedWindMph": 6.2,
+      "sources": {
+        "nws": {
+          "tempF": 54,
+          "precipProbability": 29,
+          "windMph": 6
+        },
+        "openMeteo": {
+          "tempF": 51.2,
+          "precipProbability": 8,
+          "windMph": 3.7
+        },
+        "metNo": {
+          "tempF": 55.9,
+          "precipProbability": null,
+          "windMph": 9.6
+        },
+        "dwdIcon": {
+          "tempF": 52.8,
           "precipProbability": null,
           "windMph": 5.7
         }
       }
     },
     {
-      "timeISO": "2026-12-13T21:00:00.000-05:00",
-      "blendedTempF": 53,
-      "blendedPrecipProbability": 25,
-      "blendedWindMph": 6.3,
+      "timeISO": "2026-12-14T03:00:00.000-05:00",
+      "blendedTempF": 53.7,
+      "blendedPrecipProbability": 23.5,
+      "blendedWindMph": 6.1,
       "sources": {
         "nws": {
-          "tempF": 51,
-          "precipProbability": 11,
-          "windMph": 5
+          "tempF": 54,
+          "precipProbability": 38,
+          "windMph": 7
         },
         "openMeteo": {
-          "tempF": 53.1,
-          "precipProbability": 39,
-          "windMph": 5.7
+          "tempF": 51.2,
+          "precipProbability": 9,
+          "windMph": 2.7
         },
         "metNo": {
-          "tempF": 54.1,
+          "tempF": 56.1,
           "precipProbability": null,
-          "windMph": 8.7
+          "windMph": 9.6
         },
         "dwdIcon": {
-          "tempF": 53.9,
+          "tempF": 53.4,
           "precipProbability": null,
-          "windMph": 5.7
+          "windMph": 5.1
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T04:00:00.000-05:00",
+      "blendedTempF": 54,
+      "blendedPrecipProbability": 27,
+      "blendedWindMph": 7,
+      "sources": {
+        "nws": {
+          "tempF": 55,
+          "precipProbability": 38,
+          "windMph": 8
+        },
+        "openMeteo": {
+          "tempF": 51.8,
+          "precipProbability": 16,
+          "windMph": 5.8
+        },
+        "metNo": {
+          "tempF": 56.1,
+          "precipProbability": null,
+          "windMph": 9.8
+        },
+        "dwdIcon": {
+          "tempF": 53.2,
+          "precipProbability": null,
+          "windMph": 4.4
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T05:00:00.000-05:00",
+      "blendedTempF": 55,
+      "blendedPrecipProbability": 39,
+      "blendedWindMph": 7.4,
+      "sources": {
+        "nws": {
+          "tempF": 55,
+          "precipProbability": 51,
+          "windMph": 8
+        },
+        "openMeteo": {
+          "tempF": 54.8,
+          "precipProbability": 27,
+          "windMph": 7.1
+        },
+        "metNo": {
+          "tempF": 56.5,
+          "precipProbability": null,
+          "windMph": 9.8
+        },
+        "dwdIcon": {
+          "tempF": 53.7,
+          "precipProbability": null,
+          "windMph": 4.8
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T06:00:00.000-05:00",
+      "blendedTempF": 55.6,
+      "blendedPrecipProbability": 44,
+      "blendedWindMph": 8,
+      "sources": {
+        "nws": {
+          "tempF": 56,
+          "precipProbability": 51,
+          "windMph": 9
+        },
+        "openMeteo": {
+          "tempF": 55.7,
+          "precipProbability": 37,
+          "windMph": 6.8
+        },
+        "metNo": {
+          "tempF": 55.9,
+          "precipProbability": null,
+          "windMph": 10.1
+        },
+        "dwdIcon": {
+          "tempF": 54.6,
+          "precipProbability": null,
+          "windMph": 6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T07:00:00.000-05:00",
+      "blendedTempF": 55.6,
+      "blendedPrecipProbability": 82,
+      "blendedWindMph": 8.4,
+      "sources": {
+        "nws": {
+          "tempF": 57,
+          "precipProbability": 96,
+          "windMph": 9
+        },
+        "openMeteo": {
+          "tempF": 55.8,
+          "precipProbability": 68,
+          "windMph": 8.5
+        },
+        "metNo": {
+          "tempF": 54.3,
+          "precipProbability": null,
+          "windMph": 9.8
+        },
+        "dwdIcon": {
+          "tempF": 55.2,
+          "precipProbability": null,
+          "windMph": 6.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T08:00:00.000-05:00",
+      "blendedTempF": 55.9,
+      "blendedPrecipProbability": 96,
+      "blendedWindMph": 9.5,
+      "sources": {
+        "nws": {
+          "tempF": 57,
+          "precipProbability": 96,
+          "windMph": 12
+        },
+        "openMeteo": {
+          "tempF": 56.7,
+          "precipProbability": 96,
+          "windMph": 8.6
+        },
+        "metNo": {
+          "tempF": 54.5,
+          "precipProbability": null,
+          "windMph": 10.5
+        },
+        "dwdIcon": {
+          "tempF": 55.5,
+          "precipProbability": null,
+          "windMph": 7
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T09:00:00.000-05:00",
+      "blendedTempF": 57.3,
+      "blendedPrecipProbability": 96,
+      "blendedWindMph": 11.5,
+      "sources": {
+        "nws": {
+          "tempF": 58,
+          "precipProbability": 96,
+          "windMph": 13
+        },
+        "openMeteo": {
+          "tempF": 58.1,
+          "precipProbability": 96,
+          "windMph": 12.7
+        },
+        "metNo": {
+          "tempF": 55.9,
+          "precipProbability": null,
+          "windMph": 11.9
+        },
+        "dwdIcon": {
+          "tempF": 57.1,
+          "precipProbability": null,
+          "windMph": 8.4
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T10:00:00.000-05:00",
+      "blendedTempF": 59.2,
+      "blendedPrecipProbability": 96,
+      "blendedWindMph": 12.5,
+      "sources": {
+        "nws": {
+          "tempF": 60,
+          "precipProbability": 96,
+          "windMph": 14
+        },
+        "openMeteo": {
+          "tempF": 59.4,
+          "precipProbability": 96,
+          "windMph": 14.4
+        },
+        "metNo": {
+          "tempF": 57.7,
+          "precipProbability": null,
+          "windMph": 13
+        },
+        "dwdIcon": {
+          "tempF": 59.6,
+          "precipProbability": null,
+          "windMph": 8.5
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T11:00:00.000-05:00",
+      "blendedTempF": 61.1,
+      "blendedPrecipProbability": 96,
+      "blendedWindMph": 13.8,
+      "sources": {
+        "nws": {
+          "tempF": 61,
+          "precipProbability": 96,
+          "windMph": 15
+        },
+        "openMeteo": {
+          "tempF": 61.1,
+          "precipProbability": 96,
+          "windMph": 16
+        },
+        "metNo": {
+          "tempF": 60.1,
+          "precipProbability": null,
+          "windMph": 14.8
+        },
+        "dwdIcon": {
+          "tempF": 62,
+          "precipProbability": null,
+          "windMph": 9.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T12:00:00.000-05:00",
+      "blendedTempF": 62.8,
+      "blendedPrecipProbability": 96,
+      "blendedWindMph": 13.8,
+      "sources": {
+        "nws": {
+          "tempF": 62,
+          "precipProbability": 96,
+          "windMph": 16
+        },
+        "openMeteo": {
+          "tempF": 61.7,
+          "precipProbability": 96,
+          "windMph": 15.6
+        },
+        "metNo": {
+          "tempF": 64,
+          "precipProbability": null,
+          "windMph": 13
+        },
+        "dwdIcon": {
+          "tempF": 63.6,
+          "precipProbability": null,
+          "windMph": 10.7
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T13:00:00.000-05:00",
+      "blendedTempF": 63.6,
+      "blendedPrecipProbability": 98,
+      "blendedWindMph": 14.2,
+      "sources": {
+        "nws": {
+          "tempF": 63,
+          "precipProbability": 100,
+          "windMph": 16
+        },
+        "openMeteo": {
+          "tempF": 61.6,
+          "precipProbability": 96,
+          "windMph": 16.1
+        },
+        "metNo": {
+          "tempF": 65.7,
+          "precipProbability": null,
+          "windMph": 13.9
+        },
+        "dwdIcon": {
+          "tempF": 63.9,
+          "precipProbability": null,
+          "windMph": 10.9
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T14:00:00.000-05:00",
+      "blendedTempF": 63.6,
+      "blendedPrecipProbability": 99,
+      "blendedWindMph": 14.9,
+      "sources": {
+        "nws": {
+          "tempF": 63,
+          "precipProbability": 100,
+          "windMph": 16
+        },
+        "openMeteo": {
+          "tempF": 61.6,
+          "precipProbability": 98,
+          "windMph": 18.3
+        },
+        "metNo": {
+          "tempF": 67.1,
+          "precipProbability": null,
+          "windMph": 14.8
+        },
+        "dwdIcon": {
+          "tempF": 62.7,
+          "precipProbability": null,
+          "windMph": 10.6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T15:00:00.000-05:00",
+      "blendedTempF": 63.4,
+      "blendedPrecipProbability": 99,
+      "blendedWindMph": 14.6,
+      "sources": {
+        "nws": {
+          "tempF": 64,
+          "precipProbability": 100,
+          "windMph": 15
+        },
+        "openMeteo": {
+          "tempF": 61.3,
+          "precipProbability": 98,
+          "windMph": 18
+        },
+        "metNo": {
+          "tempF": 65.5,
+          "precipProbability": null,
+          "windMph": 14.1
+        },
+        "dwdIcon": {
+          "tempF": 62.7,
+          "precipProbability": null,
+          "windMph": 11.3
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T16:00:00.000-05:00",
+      "blendedTempF": 63.5,
+      "blendedPrecipProbability": 99,
+      "blendedWindMph": 12.2,
+      "sources": {
+        "nws": {
+          "tempF": 64,
+          "precipProbability": 100,
+          "windMph": 14
+        },
+        "openMeteo": {
+          "tempF": 62.2,
+          "precipProbability": 98,
+          "windMph": 12.4
+        },
+        "metNo": {
+          "tempF": 65.8,
+          "precipProbability": null,
+          "windMph": 13.6
+        },
+        "dwdIcon": {
+          "tempF": 61.8,
+          "precipProbability": null,
+          "windMph": 8.6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T17:00:00.000-05:00",
+      "blendedTempF": 63,
+      "blendedPrecipProbability": 99,
+      "blendedWindMph": 10.8,
+      "sources": {
+        "nws": {
+          "tempF": 63,
+          "precipProbability": 100,
+          "windMph": 13
+        },
+        "openMeteo": {
+          "tempF": 62,
+          "precipProbability": 98,
+          "windMph": 10.8
+        },
+        "metNo": {
+          "tempF": 64.6,
+          "precipProbability": null,
+          "windMph": 12.1
+        },
+        "dwdIcon": {
+          "tempF": 62.2,
+          "precipProbability": null,
+          "windMph": 7.4
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T18:00:00.000-05:00",
+      "blendedTempF": 62.6,
+      "blendedPrecipProbability": 99,
+      "blendedWindMph": 8.4,
+      "sources": {
+        "nws": {
+          "tempF": 63,
+          "precipProbability": 100,
+          "windMph": 10
+        },
+        "openMeteo": {
+          "tempF": 61.8,
+          "precipProbability": 98,
+          "windMph": 10.4
+        },
+        "metNo": {
+          "tempF": 63.9,
+          "precipProbability": null,
+          "windMph": 11.4
+        },
+        "dwdIcon": {
+          "tempF": 61.7,
+          "precipProbability": null,
+          "windMph": 1.6
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T19:00:00.000-05:00",
+      "blendedTempF": 62.1,
+      "blendedPrecipProbability": 80,
+      "blendedWindMph": 7.9,
+      "sources": {
+        "nws": {
+          "tempF": 62,
+          "precipProbability": 62,
+          "windMph": 9
+        },
+        "openMeteo": {
+          "tempF": 63.1,
+          "precipProbability": 98,
+          "windMph": 11.2
+        },
+        "metNo": {
+          "tempF": 62.4,
+          "precipProbability": null,
+          "windMph": 8.3
+        },
+        "dwdIcon": {
+          "tempF": 61,
+          "precipProbability": null,
+          "windMph": 3.2
+        }
+      }
+    },
+    {
+      "timeISO": "2026-12-14T20:00:00.000-05:00",
+      "blendedTempF": 62.3,
+      "blendedPrecipProbability": 49.5,
+      "blendedWindMph": 7.5,
+      "sources": {
+        "nws": {
+          "tempF": 63,
+          "precipProbability": 62,
+          "windMph": 8
+        },
+        "openMeteo": {
+          "tempF": 64.3,
+          "precipProbability": 37,
+          "windMph": 12.4
+        },
+        "metNo": {
+          "tempF": 60.8,
+          "precipProbability": null,
+          "windMph": 4.5
+        },
+        "dwdIcon": {
+          "tempF": 60.9,
+          "precipProbability": null,
+          "windMph": 5
         }
       }
     }
