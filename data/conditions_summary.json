@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-18T11:15:47.500-05:00",
+  "generatedAt": "2026-12-19T10:28:50.388-05:00",
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "sources": {
       "nws": {
-        "date": "2026-12-18",
-        "summary": "Mostly Sunny",
-        "precipProbability": 0,
-        "windMph": 7,
+        "date": "2026-12-19",
+        "summary": "Partly Sunny",
+        "precipProbability": 1,
+        "windMph": 9,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "summary": "Overcast",
         "precipProbability": 0,
-        "windMph": 17.4,
+        "windMph": 17,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "summary": "Partlycloudy Day",
         "precipProbability": null,
-        "windMph": 8.1,
+        "windMph": 8.7,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "summary": "Overcast",
         "precipProbability": null,
-        "windMph": 5.6,
+        "windMph": 7.8,
         "rain": false,
         "snow": false,
         "thunder": false,
@@ -50,17 +50,17 @@
       "rainSignal": "off",
       "snowSignal": "off",
       "thunderSignal": "off",
-      "avgPrecipProbability": 0,
-      "avgWindMph": 9.5,
+      "avgPrecipProbability": 0.5,
+      "avgWindMph": 10.6,
       "windSignal": "weak",
       "summary": "Mostly quiet signal"
     },
-    "writeup": "Weather looks fairly quiet with temperatures near 51° / 33°."
+    "writeup": "Weather looks fairly quiet with temperatures near 44° / 30°."
   },
   "next7Summary": {
     "rainDays": 2,
     "snowDays": 0,
     "thunderDays": 0,
-    "windyDays": 4
+    "windyDays": 5
   }
 }
