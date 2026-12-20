@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-19T10:28:50.388-05:00",
+  "generatedAt": "2026-12-20T10:41:44.674-05:00",
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "sources": {
       "nws": {
-        "date": "2026-12-19",
-        "summary": "Partly Sunny",
+        "date": "2026-12-20",
+        "summary": "Sunny",
         "precipProbability": 1,
-        "windMph": 9,
+        "windMph": 10,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-19",
-        "summary": "Overcast",
+        "date": "2026-12-20",
+        "summary": "Clear",
         "precipProbability": 0,
-        "windMph": 17,
+        "windMph": 17.4,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "summary": "Partlycloudy Day",
         "precipProbability": null,
-        "windMph": 8.7,
+        "windMph": 11.2,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-19",
-        "summary": "Overcast",
+        "date": "2026-12-20",
+        "summary": "Mainly clear",
         "precipProbability": null,
-        "windMph": 7.8,
+        "windMph": 6.7,
         "rain": false,
         "snow": false,
         "thunder": false,
@@ -51,16 +51,16 @@
       "snowSignal": "off",
       "thunderSignal": "off",
       "avgPrecipProbability": 0.5,
-      "avgWindMph": 10.6,
+      "avgWindMph": 11.3,
       "windSignal": "weak",
       "summary": "Mostly quiet signal"
     },
-    "writeup": "Weather looks fairly quiet with temperatures near 44° / 30°."
+    "writeup": "Weather looks fairly quiet with temperatures near 51° / 32°."
   },
   "next7Summary": {
     "rainDays": 2,
     "snowDays": 0,
     "thunderDays": 0,
-    "windyDays": 5
+    "windyDays": 4
   }
 }
