@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-20T10:41:44.674-05:00",
+  "generatedAt": "2026-12-21T14:49:41.425-05:00",
   "today": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "sources": {
       "nws": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "summary": "Sunny",
         "precipProbability": 1,
-        "windMph": 10,
+        "windMph": 9,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "summary": "Clear",
-        "precipProbability": 0,
-        "windMph": 17.4,
+        "precipProbability": 2,
+        "windMph": 18.6,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-20",
-        "summary": "Partlycloudy Day",
+        "date": "2026-12-21",
+        "summary": "Clearsky Day",
         "precipProbability": null,
-        "windMph": 11.2,
+        "windMph": 7.4,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-20",
-        "summary": "Mainly clear",
+        "date": "2026-12-21",
+        "summary": "Clear",
         "precipProbability": null,
-        "windMph": 6.7,
+        "windMph": 7.7,
         "rain": false,
         "snow": false,
         "thunder": false,
@@ -50,17 +50,17 @@
       "rainSignal": "off",
       "snowSignal": "off",
       "thunderSignal": "off",
-      "avgPrecipProbability": 0.5,
-      "avgWindMph": 11.3,
+      "avgPrecipProbability": 1.5,
+      "avgWindMph": 10.7,
       "windSignal": "weak",
       "summary": "Mostly quiet signal"
     },
-    "writeup": "Weather looks fairly quiet with temperatures near 51° / 32°."
+    "writeup": "Weather looks fairly quiet with temperatures near 61° / 38°."
   },
   "next7Summary": {
-    "rainDays": 2,
-    "snowDays": 0,
+    "rainDays": 4,
+    "snowDays": 1,
     "thunderDays": 0,
-    "windyDays": 4
+    "windyDays": 6
   }
 }
