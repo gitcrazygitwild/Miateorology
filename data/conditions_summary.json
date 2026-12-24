@@ -4,63 +4,63 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-23T12:21:26.521-05:00",
+  "generatedAt": "2026-12-24T12:17:02.554-05:00",
   "today": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "sources": {
       "nws": {
-        "date": "2026-12-23",
-        "summary": "Rain Showers Likely",
+        "date": "2026-12-24",
+        "summary": "Light Rain",
         "precipProbability": 100,
-        "windMph": 15,
+        "windMph": 13,
         "rain": true,
-        "snow": false,
+        "snow": true,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "summary": "Rain",
-        "precipProbability": 92,
-        "windMph": 46.1,
+        "precipProbability": 94,
+        "windMph": 40,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-23",
-        "summary": "Lightrain",
+        "date": "2026-12-24",
+        "summary": "Heavyrain",
         "precipProbability": null,
-        "windMph": 16.1,
+        "windMph": 13.4,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-23",
-        "summary": "Rain",
+        "date": "2026-12-24",
+        "summary": "Thunderstorm",
         "precipProbability": null,
-        "windMph": 13.1,
-        "rain": true,
+        "windMph": 11,
+        "rain": false,
         "snow": false,
-        "thunder": false,
+        "thunder": true,
         "precipExpected": true
       }
     },
     "consensus": {
       "rainSignal": "strong",
-      "snowSignal": "off",
-      "thunderSignal": "off",
-      "avgPrecipProbability": 96,
-      "avgWindMph": 22.6,
+      "snowSignal": "weak",
+      "thunderSignal": "weak",
+      "avgPrecipProbability": 97,
+      "avgWindMph": 19.4,
       "windSignal": "strong",
       "summary": "Rain signal present"
     },
-    "writeup": "Showers look likely with temperatures near 70° / 51° and about 96% average precipitation signal plus wind around 23 mph."
+    "writeup": "Showers look likely with temperatures near 68° / 45° and about 97% average precipitation signal plus wind around 19 mph. A sharp cooler turn follows the next day."
   },
   "next7Summary": {
-    "rainDays": 5,
-    "snowDays": 0,
+    "rainDays": 4,
+    "snowDays": 1,
     "thunderDays": 0,
-    "windyDays": 6
+    "windyDays": 7
   }
 }
