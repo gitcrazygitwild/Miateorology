@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-27T11:58:35.484-05:00",
+  "generatedAt": "2026-12-28T15:50:19.801-05:00",
   "today": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "sources": {
       "nws": {
-        "date": "2026-12-27",
-        "summary": "Mostly Cloudy then Chance Rain Showers",
-        "precipProbability": 98,
-        "windMph": 21,
+        "date": "2026-12-28",
+        "summary": "Light Rain",
+        "precipProbability": 88,
+        "windMph": 23,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-27",
-        "summary": "Rain",
-        "precipProbability": 76,
-        "windMph": 28.4,
-        "rain": true,
-        "snow": false,
+        "date": "2026-12-28",
+        "summary": "Snow",
+        "precipProbability": 100,
+        "windMph": 55.3,
+        "rain": false,
+        "snow": true,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-27",
-        "summary": "Cloudy",
+        "date": "2026-12-28",
+        "summary": "Lightrainshowers Night",
         "precipProbability": null,
-        "windMph": 12.8,
+        "windMph": 19.7,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "summary": "Rain",
         "precipProbability": null,
-        "windMph": 5.1,
+        "windMph": 18.4,
         "rain": true,
         "snow": false,
         "thunder": false,
@@ -48,14 +48,14 @@
     },
     "consensus": {
       "rainSignal": "strong",
-      "snowSignal": "off",
+      "snowSignal": "weak",
       "thunderSignal": "off",
-      "avgPrecipProbability": 87,
-      "avgWindMph": 16.8,
-      "windSignal": "medium",
+      "avgPrecipProbability": 94,
+      "avgWindMph": 29.1,
+      "windSignal": "strong",
       "summary": "Rain signal present"
     },
-    "writeup": "Showers look likely with temperatures near 46° / 35° and about 87% average precipitation signal plus wind around 17 mph."
+    "writeup": "Showers look likely with temperatures near 46° / 39° and about 94% average precipitation signal plus wind around 29 mph."
   },
   "next7Summary": {
     "rainDays": 3,
