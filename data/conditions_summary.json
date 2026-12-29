@@ -4,42 +4,42 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-28T15:50:19.801-05:00",
+  "generatedAt": "2026-12-29T13:03:59.004-05:00",
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "sources": {
       "nws": {
-        "date": "2026-12-28",
-        "summary": "Light Rain",
-        "precipProbability": 88,
-        "windMph": 23,
+        "date": "2026-12-29",
+        "summary": "Partly Sunny",
+        "precipProbability": 71,
+        "windMph": 6,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-28",
-        "summary": "Snow",
-        "precipProbability": 100,
-        "windMph": 55.3,
-        "rain": false,
-        "snow": true,
+        "date": "2026-12-29",
+        "summary": "Rain",
+        "precipProbability": 58,
+        "windMph": 22.8,
+        "rain": true,
+        "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-28",
-        "summary": "Lightrainshowers Night",
+        "date": "2026-12-29",
+        "summary": "Lightrain",
         "precipProbability": null,
-        "windMph": 19.7,
+        "windMph": 10.3,
         "rain": true,
         "snow": false,
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-28",
-        "summary": "Rain",
+        "date": "2026-12-29",
+        "summary": "Rain showers",
         "precipProbability": null,
-        "windMph": 18.4,
+        "windMph": 7.7,
         "rain": true,
         "snow": false,
         "thunder": false,
@@ -48,19 +48,19 @@
     },
     "consensus": {
       "rainSignal": "strong",
-      "snowSignal": "weak",
+      "snowSignal": "off",
       "thunderSignal": "off",
-      "avgPrecipProbability": 94,
-      "avgWindMph": 29.1,
-      "windSignal": "strong",
+      "avgPrecipProbability": 64.5,
+      "avgWindMph": 11.7,
+      "windSignal": "medium",
       "summary": "Rain signal present"
     },
-    "writeup": "Showers look likely with temperatures near 46° / 39° and about 94% average precipitation signal plus wind around 29 mph."
+    "writeup": "Showers look likely with temperatures near 52° / 36° and about 65% average precipitation signal."
   },
   "next7Summary": {
     "rainDays": 3,
     "snowDays": 0,
     "thunderDays": 0,
-    "windyDays": 5
+    "windyDays": 4
   }
 }

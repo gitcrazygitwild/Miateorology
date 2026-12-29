@@ -1,0 +1,86 @@
+{
+  "observationVersion": 2,
+  "precipitationForecastVersion": 2,
+  "precipitationHours": 15,
+  "targetDate": "2026-12-28",
+  "observedFromStation": "KRIC",
+  "observationCount": 112,
+  "observed": {
+    "highF": 46.9,
+    "lowF": 42.8,
+    "maxWindMph": 26.4,
+    "precipOccurred": true
+  },
+  "snapshotUsed": "2026-12-27_for_2026-12-28.json",
+  "scores": [
+    {
+      "provider": "dwdIcon",
+      "predicted": {
+        "highF": 48.1,
+        "lowF": 36.5,
+        "windMph": 17.4,
+        "precipProbability": null,
+        "precipExpected": true
+      },
+      "errors": {
+        "highAbsF": 1.2,
+        "lowAbsF": 6.3,
+        "windAbsMph": 9,
+        "precipEventMiss": 0,
+        "overallAbsF": 3.7
+      }
+    },
+    {
+      "provider": "openMeteo",
+      "predicted": {
+        "highF": 44,
+        "lowF": 38.2,
+        "windMph": 59.7,
+        "precipProbability": 100,
+        "precipExpected": true
+      },
+      "errors": {
+        "highAbsF": 2.9,
+        "lowAbsF": 4.6,
+        "windAbsMph": 33.3,
+        "precipEventMiss": 0,
+        "overallAbsF": 3.8
+      }
+    },
+    {
+      "provider": "metNo",
+      "predicted": {
+        "highF": 43.9,
+        "lowF": 36.7,
+        "windMph": 23.9,
+        "precipProbability": null,
+        "precipExpected": true
+      },
+      "errors": {
+        "highAbsF": 3,
+        "lowAbsF": 6.1,
+        "windAbsMph": 2.5,
+        "precipEventMiss": 0,
+        "overallAbsF": 4.6
+      }
+    },
+    {
+      "provider": "nws",
+      "predicted": {
+        "highF": 49,
+        "lowF": 31,
+        "windMph": 22,
+        "precipProbability": 97,
+        "precipExpected": true
+      },
+      "errors": {
+        "highAbsF": 2.1,
+        "lowAbsF": 11.8,
+        "windAbsMph": 4.4,
+        "precipEventMiss": 0,
+        "overallAbsF": 6.9
+      }
+    }
+  ],
+  "computedAt": "2026-12-29T13:03:59.004-05:00"
+}
