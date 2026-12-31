@@ -4,31 +4,31 @@
     "lat": 37.5407,
     "lon": -77.436
   },
-  "generatedAt": "2026-12-30T17:55:16.004-05:00",
+  "generatedAt": "2026-12-31T12:55:05.893-05:00",
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "sources": {
       "nws": {
-        "date": "2026-12-30",
-        "summary": "Mostly Sunny",
+        "date": "2026-12-31",
+        "summary": "Sunny",
         "precipProbability": 0,
-        "windMph": 3,
+        "windMph": 7,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "openMeteo": {
-        "date": "2026-12-30",
-        "summary": "Overcast",
-        "precipProbability": 7,
-        "windMph": 22.6,
+        "date": "2026-12-31",
+        "summary": "Clear",
+        "precipProbability": 0,
+        "windMph": 14.5,
         "rain": false,
         "snow": false,
         "thunder": false
       },
       "metNo": {
-        "date": "2026-12-30",
-        "summary": "Clearsky Night",
+        "date": "2026-12-31",
+        "summary": "Clearsky Day",
         "precipProbability": null,
         "windMph": 6.9,
         "rain": false,
@@ -36,31 +36,31 @@
         "thunder": false
       },
       "dwdIcon": {
-        "date": "2026-12-30",
-        "summary": "Light rain",
+        "date": "2026-12-31",
+        "summary": "Clear",
         "precipProbability": null,
-        "windMph": 7.7,
-        "rain": true,
+        "windMph": 5.7,
+        "rain": false,
         "snow": false,
         "thunder": false,
-        "precipExpected": true
+        "precipExpected": false
       }
     },
     "consensus": {
-      "rainSignal": "weak",
+      "rainSignal": "off",
       "snowSignal": "off",
       "thunderSignal": "off",
-      "avgPrecipProbability": 3.5,
-      "avgWindMph": 10.1,
-      "windSignal": "medium",
+      "avgPrecipProbability": 0,
+      "avgWindMph": 8.5,
+      "windSignal": "weak",
       "summary": "Mostly quiet signal"
     },
-    "writeup": "It looks breezy to windy with temperatures near 46° / 33°."
+    "writeup": "Weather looks fairly quiet with temperatures near 46° / 28°."
   },
   "next7Summary": {
-    "rainDays": 1,
+    "rainDays": 0,
     "snowDays": 0,
     "thunderDays": 0,
-    "windyDays": 4
+    "windyDays": 2
   }
 }
